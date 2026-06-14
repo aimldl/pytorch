@@ -1,11 +1,11 @@
 # PyTorch
+* Homepage: [PyTorch Official Website](https://pytorch.org/)
+
 PyTorch is an open-source deep learning framework designed for flexible and high-performance machine learning research and production. It provides tensor computation (similar to NumPy) with strong GPU acceleration, and deep neural network capabilities built on an automatic differentiation (Autograd) system.
 
 Originally developed by Meta (Facebook AI Research), PyTorch is now governed by the PyTorch Foundation under the Linux Foundation, making it a vendor-neutral, community-driven open-source project. [1](https://legalclarity.org/who-owns-pytorch-meta-the-linux-foundation-or-both/)
 
 PyTorch is widely used in both academia and industry, and has become one of the dominant frameworks for modern deep learning workloads.
-
-* Homepage: [PyTorch Official Website](https://pytorch.org/)
 
 ```bash
 $ python -c "import torch; print(torch.__version__)"
