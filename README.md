@@ -13,6 +13,109 @@ $ python -c "import torch; print(torch.__version__)"
 $
 ```
 ---
+## 🚀 Recommended Flow
+
+This repository is designed as a **learning + execution system**.
+
+Follow this order:
+
+1. SETUP.md
+2. ROADMAP.md
+3. Start with:
+   - `docs/01-basics/01-tensors.ipynb`
+4. For each step:
+   - Study → then immediately implement:
+   - `projects/01-tensors/`
+
+------
+
+## 🧭 Repository Structure
+
+```
+env/        → Environment setup (optional reference)
+docs/       → Step-by-step learning materials (main path)
+projects/   → Hands-on implementations (must-do)
+systems/    → Advanced system/infra topics (reference)
+prompts/    → LLM prompt templates (automation)
+```
+
+------
+
+## 🔥 How to Use This Repo (Important)
+
+> ❌ Do NOT just read docs
+>  ✅ Always pair docs with projects
+
+### ✅ Correct usage pattern
+
+```
+docs/01-basics/01-tensors.ipynb
+    ↓
+projects/01-tensors/
+```
+
+Repeat this pattern throughout the repo.
+
+------
+
+## 📚 Learning Path Overview
+
+### Step 1. Core PyTorch
+
+- [ ] tensors
+- [ ] autograd
+- [ ] nn.Module
+- [ ] training loop
+
+### Step 2. Model Building
+
+- [ ] CNN
+- [ ] RNN
+- [ ] Transformer
+
+### Step 3. Modern PyTorch (2.x)
+
+- [ ] torch.compile
+- [ ] AMP
+- [ ] performance optimization
+
+### Step 4. Large Scale Systems
+
+- [ ] distributed training (DDP)
+- [ ] multi-node training
+- [ ] Slurm / cluster execution
+
+### Step 5. LLM Systems
+
+- [ ] tokenization
+- [ ] pretraining / finetuning
+- [ ] serving: vLLM, Triton
+- [ ] end-to-end pipeline
+
+------
+
+## ⚠️ Design Principles
+
+This repo follows these rules:
+
+- Simple > complex
+- Flow > completeness
+- Execution > theory
+- Separation of concerns:
+  - docs ≠ projects ≠ systems
+
+------
+
+## PyTorch Core Components
+
+- `torch`: Tensor library
+- `torch.nn`: Neural networks
+- `torch.autograd`: Automatic differentiation
+- `torch.optim`: Optimization
+- `torch.utils.data`: Data loading
+
+------
+
 ## Key Features (PyTorch 2.x)
 
 ### 1. Python-first and Dynamic Execution
