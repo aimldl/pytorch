@@ -1,0 +1,80 @@
+format: jb-book
+root: PREFACE
+parts:
+- caption: 1 Pytorch Core
+  chapters:
+  - file: 1-pytorch-core/01-getting-started-with-tensors-and-autograd/README
+  - file: 1-pytorch-core/02-building-your-first-neural-network/README
+  - file: 1-pytorch-core/03-end-to-end-training-workflow/README
+  - file: 1-pytorch-core/04-improving-training-and-debugging-models/README
+  - file: 1-pytorch-core/05-learning-common-model-architectures/README
+  - file: 1-pytorch-core/06-working-with-real-world-datasets-and-tasks/README
+  - file: 1-pytorch-core/07-modern-pytorch-features-and-performance/README
+  - file: 1-pytorch-core/08-scaling-to-distributed-and-production/README
+  - file: 1-pytorch-core/09-advanced-research-and-customization/README
+- caption: 2 Llm
+  chapters:
+  - file: 2-llm/01-transformer-fundamentals/README
+  - file: 2-llm/02-building-gpt-from-scratch/README
+  - file: 2-llm/03-full-and-efficient-finetuning/README
+  - file: 2-llm/04-instruction-tuning-and-sft/README
+  - file: 2-llm/05-rlhf-and-alignment/README
+  - file: 2-llm/06-llm-dataset-and-tokenization/README
+  - file: 2-llm/07-pretraining-small-language-model/README
+  - file: 2-llm/08-scaling-training-with-megatron-and-nemo/README
+  - file: 2-llm/09-evaluation-and-benchmarking/README
+- caption: 3 Ecosystem
+  chapters:
+  - file: 3-ecosystem/01-huggingface-core/README
+  - file: 3-ecosystem/02-pytorch-lightning/README
+  - file: 3-ecosystem/03-huggingface-peft-trl/README
+  - file: 3-ecosystem/04-quantization-tools/README
+  - file: 3-ecosystem/05-deepspeed/README
+  - file: 3-ecosystem/06-megatron-lm/README
+  - file: 3-ecosystem/07-nvidia-nemo/README
+  - file: 3-ecosystem/08-google-maxtext/README
+  - file: 3-ecosystem/09-framework-interoperability/README
+- caption: 4 Scaling
+  chapters:
+  - file: 4-scaling/01-data-pipeline/README
+  - file: 4-scaling/02-experiment-management/README
+  - file: 4-scaling/03-memory-optimization/README
+  - file: 4-scaling/04-distributed-training/README
+  - file: 4-scaling/05-multi-node-gpu/README
+  - file: 4-scaling/06-slurm-cluster/README
+  - file: 4-scaling/07-fault-tolerance/README
+  - file: 4-scaling/08-ml-cicd-pipelines/README
+  - file: 4-scaling/09-model-registry/README
+- caption: 5 Serving
+  chapters:
+  - file: 5-serving/01-ollama/README
+  - file: 5-serving/02-fastapi/README
+  - file: 5-serving/03-vllm/README
+  - file: 5-serving/04-model-quantization/README
+  - file: 5-serving/05-serving-optimization/README
+  - file: 5-serving/06-triton-inference-server/README
+  - file: 5-serving/07-torchserve/README
+  - file: 5-serving/08-llm-gateway-and-router/README
+  - file: 5-serving/09-serving-observability/README
+- caption: 6 Moe
+  chapters:
+  - file: 6-moe/01-moe-fundamentals/README
+  - file: 6-moe/02-gating-and-routing/README
+  - file: 6-moe/03-load-balancing-and-loss/README
+  - file: 6-moe/04-building-moe-from-scratch/README
+  - file: 6-moe/05-expert-parallelism/README
+  - file: 6-moe/06-advanced-moe-architectures/README
+  - file: 6-moe/07-moe-pretraining-pipelines/README
+  - file: 6-moe/08-moe-inference-and-serving/README
+  - file: 6-moe/09-moe-evaluation-and-analysis/README
+- caption: 7 Projects
+  chapters:
+  - file: 7-projects/01-tensor-and-regression/README
+  - file: 7-projects/02-simple-mlp/README
+  - file: 7-projects/03-cnn-classification/README
+  - file: 7-projects/04-transformer-from-scratch/README
+  - file: 7-projects/05-mini-gpt/README
+  - file: 7-projects/06-custom-sft-and-lora-alignment/README
+  - file: 7-projects/07-distributed-pretraining-system/README
+  - file: 7-projects/08-end-to-end-dense-llm-system/README
+  - file: 7-projects/09-end-to-end-moe-llm-system/README

@@ -853,12 +853,20 @@ def build_lesson(track_path, topic):
         ],
         "metadata": {
             "kernelspec": {
-                "display_name": "Python 3",
+                "display_name": "Python 3 (ipykernel)",
                 "language": "python",
                 "name": "python3"
             },
             "language_info": {
-                "name": "python"
+                "codemirror_mode": {
+                    "name": "ipython",
+                    "version": 3
+                },
+                "file_extension": ".py",
+                "mimetype": "text/x-python",
+                "name": "python",
+                "nbconvert_exporter": "python",
+                "pygments_lexer": "ipython3"
             }
         },
         "nbformat": 4,
@@ -918,7 +926,6 @@ def build_jupyter_book_configs():
     config_data = {
         "title": "PyTorch-LLM-Systems Engineering Curriculum",
         "author": "Antigravity & Pair Programming Partner",
-        "logo": "logo.png",
         "execute": {
             "execute_notebooks": "off" # Do not auto-execute during build to prevent CUDA errors on CPU-only builders
         },
